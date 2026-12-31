@@ -1,106 +1,88 @@
-# 👋 Hi, I'm Sumit Gupta
+```text
+███████╗██╗   ██╗███╗   ███╗██╗████████╗
+██╔════╝██║   ██║████╗ ████║██║╚══██╔══╝
+███████╗██║   ██║██╔████╔██║██║   ██║
+╚════██║██║   ██║██║╚██╔╝██║██║   ██║
+███████║╚██████╔╝██║ ╚═╝ ██║██║   ██║
+╚══════╝ ╚═════╝ ╚═╝     ╚═╝╚═╝   ╚═╝
+ ██████╗ ██╗   ██╗██████╗ ████████╗ █████╗
+██╔════╝ ██║   ██║██╔══██╗╚══██╔══╝██╔══██╗
+██║  ███╗██║   ██║██████╔╝   ██║   ███████║
+██║   ██║██║   ██║██╔═══╝    ██║   ██╔══██║
+╚██████╔╝╚██████╔╝██║        ██║   ██║  ██║
+ ╚═════╝  ╚═════╝ ╚═╝        ╚═╝   ╚═╝  ╚═╝
+```
+```text
+┌─ whoami ─────────────────────────────────┐
+│ Student developer · New Delhi, India     │
+│ Backend · AI agents · Automation         │
+│ Now building: sAkshI                     │
+└──────────────────────────────────────────┘
+```
 
-**Student Developer | Backend Systems | Automation Enthusiast**  
-📍 New Delhi, India  
-🔗 LinkedIn: https://www.linkedin.com/in/sumit-gupta-b04567323
+[`Portfolio`](https://sumitgupta.me/) · [`LinkedIn`](https://www.linkedin.com/in/sumi-tgupta)
 
----
+```text
+>>> AI & AGENTS ───────────────────────────
+```
+**[research-agent](https://github.com/Sumi-tgupta/research-agent)**<br>
+Aurelia: multi-agent research studio that writes cited, fact-checked reports.<br>
+`Python · TypeScript`
 
-## 🚀 About Me
+**[smart-devops-auditor](https://github.com/Sumi-tgupta/smart-devops-auditor)**<br>
+Multi-agent pipeline that finds bugs and vulnerabilities and suggests patches.<br>
+`Python · Google ADK · Gemini`
 
-I am a student developer focused on learning and building **backend systems, APIs, and automation workflows**.  
-My work emphasizes real-world architectures using modern JavaScript stacks.
+**[ecg-rough-fuzzy](https://github.com/Sumi-tgupta/ecg-rough-fuzzy)** · [live ↗](https://ecg-rough-fuzzy.vercel.app)<br>
+PulseLab: rough-fuzzy ECG arrhythmia research prototype (not a medical device).<br>
+`Python · JavaScript`
 
-I enjoy:
-- Designing RESTful APIs
-- Implementing authentication systems (JWT, access & refresh tokens)
-- Building full-stack MERN applications
-- Exploring automation and scalable backend patterns
+**[neuro-classifier](https://github.com/Sumi-tgupta/neuro-classifier)**<br>
+EEG and MRI classification models behind one FastAPI backend.<br>
+`Jupyter · Python · FastAPI`
 
----
+```text
+>>> WEB APPS ──────────────────────────────
+```
+**[ReadmeForge](https://github.com/Sumi-tgupta/ReadmeForge)** · [live ↗](https://readme-forge-seven.vercel.app)<br>
+Generates professional READMEs for your projects.<br>
+`JavaScript`
 
-## 🧩 Featured Projects
+**[cicd](https://github.com/Sumi-tgupta/cicd)** · [live ↗](https://cicd-gamma-one.vercel.app)<br>
+Dashboard to monitor and control software deployments, on free tiers.<br>
+`JavaScript · Docker`
 
-### 🎬 sTUBE – Video Sharing Platform
-A full-stack **MERN-based video sharing application** with secure authentication and social features.
+**[dfa-mini](https://github.com/Sumi-tgupta/dfa-mini)** · [live ↗](https://dfa-mini.vercel.app)<br>
+Visual editor to build, test and minimize DFAs.<br>
+`TypeScript`
 
-**Key Features**
-- User authentication (Signup, Login, Logout, Refresh Token)
-- Video upload & playback
-- Likes, comments, subscriptions, playlists
-- Channel profiles and dashboards
-- Responsive UI
+**[sTUBE](https://github.com/Sumi-tgupta/sTUBE)**<br>
+Video sharing platform with auth and subscriptions.<br>
+`MongoDB · Express · React · Node`
 
-**Tech Stack**
-- Frontend: React (Vite), Tailwind CSS v4, React Router, Axios, React Hook Form
-- Backend: Node.js, Express.js, MongoDB, Mongoose
-- Auth: JWT, Bcrypt
-- Media: Cloudinary, Multer
+```text
+>>> AUTOMATION & MEDIA ────────────────────
+```
+**[real-photo-video-pipeline](https://github.com/Sumi-tgupta/real-photo-video-pipeline)**<br>
+Audio to documentary video using real Wikimedia Commons photos.<br>
+`Python · Manim · GitHub Actions`
 
-📌 Repository: `sTUBE`
+**[work-transfer-animation](https://github.com/Sumi-tgupta/work-transfer-animation)**<br>
+Editable 3D animation of work moving from CPU to graphics chip.<br>
+`Python · Blender`
 
----
-
-### 🔍 Lost & Found
-A simple HTML project focused on layout structure and frontend fundamentals.
-
-📌 Repository: `lostfound`
-
----
-
-### 🌳 NEW_AVL
-An experimental project exploring AVL Trees and core data structure concepts.
-
-📌 Repository: `NEW_AVL`
-
----
-
-## 🛠️ Tech Stack & Tools
-
-**Languages**
-- JavaScript
-- HTML
-- CSS
-
-**Backend**
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-- JWT Authentication
-
-**Frontend**
-- React
-- Vite
-- Tailwind CSS
-
-**Tools**
-- Git & GitHub
-- Cloudinary
-- Multer
-- REST APIs
-
----
-
-## 📈 GitHub Activity
-
-- Actively building and experimenting with backend projects
-- Focused on learning through real-world implementations
-- Consistent incremental improvements
-
----
-
-## 🤝 Contributions
-
-Contributions, suggestions, and discussions are welcome.  
-Feel free to fork repositories and submit pull requests.
-
----
-
-## 📄 License
-
-All projects are released under the **ISC License**, unless stated otherwise.
-
----
-
-⭐ If you find my work useful, consider starring the repositories!
+```text
+┌─ stack ──────────────────────────────────┐
+│ lang   Python · TypeScript · JavaScript  │
+│ web    React · Next.js · Tailwind        │
+│ back   Node · Express · FastAPI          │
+│ data   MongoDB · Firebase                │
+│ ops    Docker · GitHub Actions · Vercel  │
+└──────────────────────────────────────────┘
+```
+```text
+┌─ loop ───────────────────────────────────┐
+│ while alive:                             │
+│     learn(); build(); ship()             │
+└──────────────────────────────────────────┘
+```
